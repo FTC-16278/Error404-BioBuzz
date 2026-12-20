@@ -25,6 +25,7 @@ package org.firstinspires.ftc.teamcode.autonomous;
 import static com.qualcomm.robotcore.hardware.DcMotor.ZeroPowerBehavior.BRAKE;
 
 import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
+import com.qualcomm.robotcore.eventloop.opmode.Disabled;
 import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.hardware.DcMotorEx;
@@ -32,7 +33,7 @@ import com.qualcomm.robotcore.hardware.PIDFCoefficients;
 import com.qualcomm.robotcore.hardware.Servo;
 
 @Autonomous(name = "Autonmous BioBuzz Position 2", group = "ERROR404")
-//@Disabled
+@Disabled
 public class AutonmousBioBuzzPosition2 extends LinearOpMode {
 
     // Declare OpMode members.
