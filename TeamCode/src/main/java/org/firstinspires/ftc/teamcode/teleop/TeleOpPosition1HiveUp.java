@@ -42,8 +42,8 @@ public class TeleOpPosition1HiveUp extends OpMode {
     private VoltageSensor batteryVoltageSensor = null;
 
     // Base target speeds
-    private static final int BASE_NECTAR_TARGET_VELOCITY = 1275;
-    private static final int BASE_POLLEN_TARGET_VELOCITY = 1225;
+    private static final int BASE_NECTAR_TARGET_VELOCITY = 1325;
+    private static final int BASE_POLLEN_TARGET_VELOCITY = 1200;
 
     // Pollen Gate Positions
     private static final double POLLEN_GATE_CLOSED = 0.0;

@@ -65,7 +65,7 @@ public class AutonomousPedroPosition2HiveDown extends LinearOpMode {
     // ==========================================
     public final double START_DELAY = 0.0;            // Seconds to wait before firing (tune at practice)
 
-    public final int POLLEN_TARGET_VELOCITY = 1225;
+    public final int POLLEN_TARGET_VELOCITY = 1200;
     public final double POLLEN_MIN_GATE_VELOCITY = POLLEN_TARGET_VELOCITY * 0.90;
     public final double POLLEN_FIRE_DURATION = 4.0;   // Seconds to fire pollen balls
 

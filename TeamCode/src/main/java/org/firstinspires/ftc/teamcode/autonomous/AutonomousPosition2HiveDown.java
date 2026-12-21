@@ -53,7 +53,7 @@ public class AutonomousPosition2HiveDown extends LinearOpMode {
     // TUNING VARIABLES (Easily adjust times and speeds here)
     // ==========================================
     // Launcher Settings
-    public final int POLLEN_TARGET_VELOCITY = 1225;
+    public final int POLLEN_TARGET_VELOCITY = 1200;
     public final double POLLEN_MIN_GATE_VELOCITY = POLLEN_TARGET_VELOCITY * 0.90;
 
     // Movement Speeds
